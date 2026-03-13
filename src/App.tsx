@@ -31,7 +31,7 @@ const App = () => {
           Our Products
         </h1>
       </div>
-      <div className="product-container grid grid-cols-4 gap-6">
+      <div className="product-container grid lg:grid-cols-4 sm:grid-cols-2  grid-cols-1 gap-6">
         {
           products.map(product => <ProductCard category={product.category} price={product.price} imgUrl={product.image} productName={product.name} key={product.name} />)
         }
